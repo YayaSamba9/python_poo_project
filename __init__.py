@@ -1,0 +1,1 @@
+#python -m mon_projet.main2
